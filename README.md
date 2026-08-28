@@ -2,18 +2,92 @@
 
 This repository contains all code for the paper:
 
-> **The MAD Risk Score: A Pre-Deployment Diagnostic for Fairness Intervention Failures in Clinical Image Classification**
-> Aditya Sanjeev, Eeshan Kavuri, 2026
+> **The Class a Fairness Audit Cannot See: Class-Within-Group Accuracy Collapse Under
+> Minimax Optimization in Clinical Imaging**
+> Aditya Sanjeev, Eeshan Kavuri. IEEE Access, submission Access-2026-24838 (2026).
 
-We audit four clinical AI architectures across multiple datasets and show that standard fairness interventions (Group DRO, Adversarial Debiasing, SMOTE) systematically fail under real-world class imbalance. The two core findings are:
+**Read this first if you are reviewing the paper.** The manuscript was substantially
+reorganised for the 2026 revision, and this README previously described an earlier version
+of the work. What follows is current.
 
-- **Source Generalization Gap (SGG)** — demographic performance disparities that persist even when aggregate accuracy looks good
-- **Metric-Accuracy Dissociation (MAD)** — standard fairness metrics failing to detect real clinical harm
+### What the paper claims
 
-We additionally introduce the **MAD Risk Score**, a pre-deployment diagnostic computable from frozen embeddings that predicts whether Group DRO will cause catastrophic per-class accuracy collapse before any training occurs.
+Fairness in clinical imaging is specified, optimized, audited and monitored over demographic
+**groups**, while the harm occurs in a **class within** a group. Every standard instrument is
+indexed one resolution coarser than the harm, so none of them sees it. Three findings:
 
-**Models:** CLIP ViT-L/14, DINOv2-Base, ResNet-50, ViT-B/16  
-**Datasets:** [Fitzpatrick17k](https://github.com/mattgroh/fitzpatrick17k), [NIH ChestX-ray14](https://www.kaggle.com/datasets/nih-chest-xrays/data), Fed-ISIC2019, ISIC 2024 SLICE-3D, DDI, PH2, PAD-UFES-20, CelebA
+1. **The failure.** Group distributionally robust optimization drives dark-skin benign lesion
+   detection to 0.000% on Fitzpatrick17k across four architectures and five seeds, while
+   demographically-aware AUC moves only from 0.744 to 0.695. Oversampling with
+   demographic-aware gradient clipping raises that same cell from 3.7% to 86.0% while cutting
+   malignant detection from 21.6% to 3.9%.
+2. **The reporting result**, which has the widest reach: per-class accuracy by
+   demographic-group × class reverses which intervention a practitioner would deploy. Read on
+   the benign column alone, gradient clipping ranks second; read on the malignant column it
+   ranks last.
+3. **A measurement result about the demographic variable itself**, independent of the rest and
+   the most transferable finding here: two independent annotations of the same Fitzpatrick17k
+   images agree on the binary dark-skin decision at κ = 0.66, leaving roughly 45% of the cell's
+   membership disputed. This reproduces on SCIN under a different scale with grader pools on
+   two continents.
+
+### What the paper does *not* claim
+
+**The MAD Risk Score is reported as a negative result, not as a working diagnostic.** An
+earlier version of this README described it as a pre-deployment diagnostic that "predicts
+whether Group DRO will cause catastrophic per-class accuracy collapse before any training
+occurs." That is not what the paper concludes. The screen's base formula has an external
+sensitivity of 0/2; its single external positive comes from the asymmetry extension, whose
+observed outcome is measured under a label simplification we did not re-run; and its
+calibration cohort is itself a false negative. Sections III-H, III-I and IV-C set out why none
+of the three candidate predictors supports deployment today. **Nothing in the paper's first
+four contributions depends on the screen.**
+
+MAD expands to **Minimax Accuracy Decoupling** (an earlier draft of this README said
+"Metric-Accuracy Dissociation"; that expansion is wrong).
+
+### Results withdrawn in the 2026 revision
+
+Seven claims were withdrawn outright after we re-derived every number from the released
+notebook outputs. If you find these in older commits or in recorded outputs, they are
+superseded:
+
+| withdrawn | why | where the paper settles it |
+|---|---|---|
+| Fed-ISIC2019 negative control | the public mirror exposes a single client id, so the split silently fell back to random and the near-zero result was true by construction | §II-A, §III-B |
+| Supplementary Table S8 (original) | the oversampling pool was drawn from the dark-skin benign **test** images | §III-D, Table S8 |
+| monotone benign skin-tone gradient | the figures appear in no released output | §III-B |
+| worked deployment example | built on an illustrative μ chosen to produce the intended answer | §III-I |
+| SMOTE fine-tuning recovery range | mis-attributed two-seed values | §III-F |
+| three fine-tuning rows (ViT-B/16, ResNet-50, DINOv2) | not reproducible from this release | Table S17 |
+| asserted intervention ordering | four paired architectures cannot support it; concordance is reported instead | §III-D |
+
+**Superseded values you will meet in recorded outputs.** ISIC 2019 appears with a
+majority-to-minority ratio of `107.3` and scores of `0.137` / `0.120`. All three are superseded:
+the ratio is not reproducible from any partition of the public mirror, and the scores were
+computed on a 1,500-image loader cap rather than the full 4,522-image minority cell. The
+correct values are `MAD_base = 0.026` and `MAD_W = 0.044`, and ISIC 2019 is counted as a
+false negative **against** the method (§III-I). Notebook `B_validation_stability_isic_ratio`
+prints both the old and the re-derived figures.
+
+Notebook `D_resubmission_experiments_MEGA` contains a **failed control** in its EXP 3 cell
+reporting 49.6% where the paper reports 0.000%. It re-partitions the data and therefore
+measures a different quantity. No result depends on it; it is retained rather than deleted.
+
+**Models:** CLIP ViT-L/14, DINOv2-Base, ResNet-50, ViT-B/16
+**Datasets:** [Fitzpatrick17k](https://github.com/mattgroh/fitzpatrick17k),
+[NIH ChestX-ray14](https://www.kaggle.com/datasets/nih-chest-xrays/data), ISIC 2019,
+ISIC 2024 SLICE-3D, DDI, PH2, PAD-UFES-20, SCIN, HAM10000, CelebA. Fed-ISIC2019 was used in
+an earlier version and is withdrawn (see above).
+
+### Verification
+
+`verification/` holds the two scripts the response letter refers to. `verify.py` re-derives the
+quantitative claims in the manuscript from the released notebook outputs and fails on any
+mismatch; `audit.py` scans for a fixed set of defect classes in both directions between the
+manuscript and its supplement. Both run from the repository root. `13_paper_build/` holds the
+manuscript source, its two figures and the scripts that generate them, so a reader can rebuild
+the PDF and confirm it matches what was submitted.
 
 ---
 

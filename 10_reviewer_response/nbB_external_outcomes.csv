@@ -1,0 +1,4 @@
+cohort,mu_cosine,n_minority,N_maj,N_min,ratio,MAD_base,MAD_W,predicted,observed_collapse,correct,source
+DDI,0.7146,48,,,,0.0733,0.104,LOW_RISK,False,True,mad_risk_external_validation_ddi.ipynb
+PH2,0.8583,40,160.0,40.0,4.0,0.0382,0.0614,LOW_RISK,False,True,PH2_measure.ipynb
+PAD-UFES-20,0.7956,26,1421.0,73.0,19.5,0.062,0.1872,ELEVATED,True,True,mad_risk_external_validation_pad_ufes.ipynb

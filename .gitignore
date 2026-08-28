@@ -1,0 +1,15 @@
+# OS and interpreter noise
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Not for public release
+_exploratory_not_released/
