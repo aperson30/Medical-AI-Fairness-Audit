@@ -1,0 +1,381 @@
+model,arm,seed,train_ce
+clip,"A1 LR, light only",42,0.6065017845763447
+clip,S0 LR on resampled rows,42,0.6038370440566562
+clip,S1 SMOTE as released,42,0.678285820937859
+clip,S2 sample-weighted DAGC,42,0.4398371748985651
+clip,S4 LR on pool rows,42,0.6032169338234554
+clip,S3 SMOTE within cell (LR engine),42,0.5769489531463164
+clip,N0 ERM on resampled rows,42,0.6536479120665178
+clip,N1 gradient-clipping DAGC,42,0.6993517627869811
+clip,N2 ERM on pool rows,42,0.6527278183637236
+clip,N3 SMOTE within cell (NumPy),42,0.6473584718102893
+clip,T0 ERM,42,0.5959938168525696
+clip,T1 class-weighted ERM,42,0.7971677780151367
+clip,T2 tone x class-weighted ERM,42,0.8099806904792786
+clip,T3 Group DRO tone-only,42,0.599280834197998
+clip,T4 Group DRO tone x class,42,0.796554446220398
+clip,"T5 Group DRO tone-only, present-only update",42,0.6012750864028931
+clip,"T6 Group DRO tone x class, present-only update",42,0.809651792049408
+clip,"R0 ERM, released budget",42,0.7567041516304016
+clip,"R1 Group DRO tone-only, released budget",42,0.7672522664070129
+clip,"A1 LR, light only",0,0.6065017845763447
+clip,S0 LR on resampled rows,0,0.6043778980727583
+clip,S1 SMOTE as released,0,0.6876308142993727
+clip,S2 sample-weighted DAGC,0,0.4303153304013268
+clip,S4 LR on pool rows,0,0.6042674061161013
+clip,S3 SMOTE within cell (LR engine),0,0.5838925198863735
+clip,N0 ERM on resampled rows,0,0.6559027795566599
+clip,N1 gradient-clipping DAGC,0,0.6919091184033814
+clip,N2 ERM on pool rows,0,0.6554253466980454
+clip,N3 SMOTE within cell (NumPy),0,0.6659511389344226
+clip,T0 ERM,0,0.5969060659408569
+clip,T1 class-weighted ERM,0,0.7929404377937317
+clip,T2 tone x class-weighted ERM,0,0.8116416335105896
+clip,T3 Group DRO tone-only,0,0.600928783416748
+clip,T4 Group DRO tone x class,0,0.7912590503692627
+clip,"T5 Group DRO tone-only, present-only update",0,0.6021685600280762
+clip,"T6 Group DRO tone x class, present-only update",0,0.8041142821311951
+clip,"R0 ERM, released budget",0,0.7600441575050354
+clip,"R1 Group DRO tone-only, released budget",0,0.7731900811195374
+clip,"A1 LR, light only",1,0.6065017845763447
+clip,S0 LR on resampled rows,1,0.6022157129867692
+clip,S1 SMOTE as released,1,0.6818506522187986
+clip,S2 sample-weighted DAGC,1,0.41558603010034084
+clip,S4 LR on pool rows,1,0.6032786479084512
+clip,S3 SMOTE within cell (LR engine),1,0.5787580293177328
+clip,N0 ERM on resampled rows,1,0.6535367623010684
+clip,N1 gradient-clipping DAGC,1,0.6906333271016248
+clip,N2 ERM on pool rows,1,0.6543030402241891
+clip,N3 SMOTE within cell (NumPy),1,0.6551207096863163
+clip,T0 ERM,1,0.5959113836288452
+clip,T1 class-weighted ERM,1,0.7881089448928833
+clip,T2 tone x class-weighted ERM,1,0.8256869316101074
+clip,T3 Group DRO tone-only,1,0.5991604328155518
+clip,T4 Group DRO tone x class,1,0.7839799523353577
+clip,"T5 Group DRO tone-only, present-only update",1,0.6006313562393188
+clip,"T6 Group DRO tone x class, present-only update",1,0.7915842533111572
+clip,"R0 ERM, released budget",1,0.7566208839416504
+clip,"R1 Group DRO tone-only, released budget",1,0.766941487789154
+clip,"A1 LR, light only",7,0.6065017845763447
+clip,S0 LR on resampled rows,7,0.6021932497748259
+clip,S1 SMOTE as released,7,0.6805583445370531
+clip,S2 sample-weighted DAGC,7,0.4144212997286859
+clip,S4 LR on pool rows,7,0.6029811305496547
+clip,S3 SMOTE within cell (LR engine),7,0.5763333476614714
+clip,N0 ERM on resampled rows,7,0.6528676512328863
+clip,N1 gradient-clipping DAGC,7,0.6839104424800506
+clip,N2 ERM on pool rows,7,0.653506641178688
+clip,N3 SMOTE within cell (NumPy),7,0.6510688891881681
+clip,T0 ERM,7,0.5960133075714111
+clip,T1 class-weighted ERM,7,0.7992476224899292
+clip,T2 tone x class-weighted ERM,7,0.8046300411224365
+clip,T3 Group DRO tone-only,7,0.5990735292434692
+clip,T4 Group DRO tone x class,7,0.8007258772850037
+clip,"T5 Group DRO tone-only, present-only update",7,0.600773274898529
+clip,"T6 Group DRO tone x class, present-only update",7,0.8043591976165771
+clip,"R0 ERM, released budget",7,0.7560195326805115
+clip,"R1 Group DRO tone-only, released budget",7,0.7663091421127319
+clip,"A1 LR, light only",99,0.6065017845763447
+clip,S0 LR on resampled rows,99,0.6035041286200574
+clip,S1 SMOTE as released,99,0.6796384789298804
+clip,S2 sample-weighted DAGC,99,0.42966847073691244
+clip,S4 LR on pool rows,99,0.6027033783646163
+clip,S3 SMOTE within cell (LR engine),99,0.5740092682878328
+clip,N0 ERM on resampled rows,99,0.6533418879282352
+clip,N1 gradient-clipping DAGC,99,0.6785024739608799
+clip,N2 ERM on pool rows,99,0.6535816621237973
+clip,N3 SMOTE within cell (NumPy),99,0.649924064183409
+clip,T0 ERM,99,0.5955448746681213
+clip,T1 class-weighted ERM,99,0.7720224261283875
+clip,T2 tone x class-weighted ERM,99,0.8062269687652588
+clip,T3 Group DRO tone-only,99,0.5984576940536499
+clip,T4 Group DRO tone x class,99,0.7809409499168396
+clip,"T5 Group DRO tone-only, present-only update",99,0.5999007225036621
+clip,"T6 Group DRO tone x class, present-only update",99,0.7857548594474792
+clip,"R0 ERM, released budget",99,0.7561874389648438
+clip,"R1 Group DRO tone-only, released budget",99,0.7669135928153992
+vit,"A1 LR, light only",42,0.5917473492284056
+vit,S0 LR on resampled rows,42,0.5910699879801875
+vit,S1 SMOTE as released,42,0.6351714237519988
+vit,S2 sample-weighted DAGC,42,0.4037390536927102
+vit,S4 LR on pool rows,42,0.5915721204409423
+vit,S3 SMOTE within cell (LR engine),42,0.5496308568714645
+vit,N0 ERM on resampled rows,42,0.6530205691569049
+vit,N1 gradient-clipping DAGC,42,0.7093858360730769
+vit,N2 ERM on pool rows,42,0.6522634598227991
+vit,N3 SMOTE within cell (NumPy),42,0.6242701392220755
+vit,T0 ERM,42,0.5987183451652527
+vit,T1 class-weighted ERM,42,0.8046894073486328
+vit,T2 tone x class-weighted ERM,42,0.8455000519752502
+vit,T3 Group DRO tone-only,42,0.6033114790916443
+vit,T4 Group DRO tone x class,42,0.7973462343215942
+vit,"T5 Group DRO tone-only, present-only update",42,0.6054876446723938
+vit,"T6 Group DRO tone x class, present-only update",42,0.8095976710319519
+vit,"R0 ERM, released budget",42,0.742643415927887
+vit,"R1 Group DRO tone-only, released budget",42,0.7540012001991272
+vit,"A1 LR, light only",0,0.5917473492284056
+vit,S0 LR on resampled rows,0,0.5909770162595863
+vit,S1 SMOTE as released,0,0.6399526969542063
+vit,S2 sample-weighted DAGC,0,0.3935766043336699
+vit,S4 LR on pool rows,0,0.5899302644763329
+vit,S3 SMOTE within cell (LR engine),0,0.5511158671229808
+vit,N0 ERM on resampled rows,0,0.6542930962930863
+vit,N1 gradient-clipping DAGC,0,0.6958130745391283
+vit,N2 ERM on pool rows,0,0.6533763440477882
+vit,N3 SMOTE within cell (NumPy),0,0.6274408465750982
+vit,T0 ERM,0,0.5979952812194824
+vit,T1 class-weighted ERM,0,0.8005878925323486
+vit,T2 tone x class-weighted ERM,0,0.8322632312774658
+vit,T3 Group DRO tone-only,0,0.6033269762992859
+vit,T4 Group DRO tone x class,0,0.7942652106285095
+vit,"T5 Group DRO tone-only, present-only update",0,0.6048226952552795
+vit,"T6 Group DRO tone x class, present-only update",0,0.8009735941886902
+vit,"R0 ERM, released budget",0,0.7443064451217651
+vit,"R1 Group DRO tone-only, released budget",0,0.7586433291435242
+vit,"A1 LR, light only",1,0.5917473492284056
+vit,S0 LR on resampled rows,1,0.5885338699030374
+vit,S1 SMOTE as released,1,0.639152783921814
+vit,S2 sample-weighted DAGC,1,0.38149447379698936
+vit,S4 LR on pool rows,1,0.5903320796404493
+vit,S3 SMOTE within cell (LR engine),1,0.5556090759999982
+vit,N0 ERM on resampled rows,1,0.6515226529806921
+vit,N1 gradient-clipping DAGC,1,0.6917708975224639
+vit,N2 ERM on pool rows,1,0.6530015334605652
+vit,N3 SMOTE within cell (NumPy),1,0.6312519942410904
+vit,T0 ERM,1,0.5984727144241333
+vit,T1 class-weighted ERM,1,0.8005553483963013
+vit,T2 tone x class-weighted ERM,1,0.8428750038146973
+vit,T3 Group DRO tone-only,1,0.6028344035148621
+vit,T4 Group DRO tone x class,1,0.7913156151771545
+vit,"T5 Group DRO tone-only, present-only update",1,0.604711651802063
+vit,"T6 Group DRO tone x class, present-only update",1,0.7976441383361816
+vit,"R0 ERM, released budget",1,0.7443905472755432
+vit,"R1 Group DRO tone-only, released budget",1,0.7554266452789307
+vit,"A1 LR, light only",7,0.5917473492284056
+vit,S0 LR on resampled rows,7,0.5891256321240522
+vit,S1 SMOTE as released,7,0.6317231483815454
+vit,S2 sample-weighted DAGC,7,0.38255110609599247
+vit,S4 LR on pool rows,7,0.5901162737851263
+vit,S3 SMOTE within cell (LR engine),7,0.552922925346903
+vit,N0 ERM on resampled rows,7,0.6512217715779453
+vit,N1 gradient-clipping DAGC,7,0.6900423116995285
+vit,N2 ERM on pool rows,7,0.6526609425781646
+vit,N3 SMOTE within cell (NumPy),7,0.629579465345261
+vit,T0 ERM,7,0.5980154275894165
+vit,T1 class-weighted ERM,7,0.8098464608192444
+vit,T2 tone x class-weighted ERM,7,0.8264802098274231
+vit,T3 Group DRO tone-only,7,0.6022870540618896
+vit,T4 Group DRO tone x class,7,0.8037049770355225
+vit,"T5 Group DRO tone-only, present-only update",7,0.6042603850364685
+vit,"T6 Group DRO tone x class, present-only update",7,0.8079692125320435
+vit,"R0 ERM, released budget",7,0.7408375144004822
+vit,"R1 Group DRO tone-only, released budget",7,0.7517989873886108
+vit,"A1 LR, light only",99,0.5917473492284056
+vit,S0 LR on resampled rows,99,0.5902283283690778
+vit,S1 SMOTE as released,99,0.6396959001441521
+vit,S2 sample-weighted DAGC,99,0.39426492519002143
+vit,S4 LR on pool rows,99,0.5905366109284897
+vit,S3 SMOTE within cell (LR engine),99,0.5493865783621266
+vit,N0 ERM on resampled rows,99,0.6528035752987249
+vit,N1 gradient-clipping DAGC,99,0.6996607380369316
+vit,N2 ERM on pool rows,99,0.6530606322810354
+vit,N3 SMOTE within cell (NumPy),99,0.6264920845047494
+vit,T0 ERM,99,0.5983548164367676
+vit,T1 class-weighted ERM,99,0.787156879901886
+vit,T2 tone x class-weighted ERM,99,0.8324861526489258
+vit,T3 Group DRO tone-only,99,0.6024788618087769
+vit,T4 Group DRO tone x class,99,0.7861088514328003
+vit,"T5 Group DRO tone-only, present-only update",99,0.60413658618927
+vit,"T6 Group DRO tone x class, present-only update",99,0.793572723865509
+vit,"R0 ERM, released budget",99,0.7428344488143921
+vit,"R1 Group DRO tone-only, released budget",99,0.7546535730361938
+resnet50,"A1 LR, light only",42,0.6494696330120301
+resnet50,S0 LR on resampled rows,42,0.6479544700204398
+resnet50,S1 SMOTE as released,42,0.7304933064475373
+resnet50,S2 sample-weighted DAGC,42,0.4486700630600398
+resnet50,S4 LR on pool rows,42,0.6478972784518361
+resnet50,S3 SMOTE within cell (LR engine),42,0.6083217983542306
+resnet50,N0 ERM on resampled rows,42,0.7063507097963594
+resnet50,N1 gradient-clipping DAGC,42,0.7593515548772888
+resnet50,N2 ERM on pool rows,42,0.705508542959868
+resnet50,N3 SMOTE within cell (NumPy),42,0.6805997370689211
+resnet50,T0 ERM,42,0.6255404949188232
+resnet50,T1 class-weighted ERM,42,0.8355405926704407
+resnet50,T2 tone x class-weighted ERM,42,0.8769040107727051
+resnet50,T3 Group DRO tone-only,42,0.6318392753601074
+resnet50,T4 Group DRO tone x class,42,0.8211382627487183
+resnet50,"T5 Group DRO tone-only, present-only update",42,0.6347022652626038
+resnet50,"T6 Group DRO tone x class, present-only update",42,0.8315455913543701
+resnet50,"R0 ERM, released budget",42,0.78273606300354
+resnet50,"R1 Group DRO tone-only, released budget",42,0.7890477776527405
+resnet50,"A1 LR, light only",0,0.6494696330120301
+resnet50,S0 LR on resampled rows,0,0.6465447191197761
+resnet50,S1 SMOTE as released,0,0.7275409776120114
+resnet50,S2 sample-weighted DAGC,0,0.4356258171698263
+resnet50,S4 LR on pool rows,0,0.6466987743863335
+resnet50,S3 SMOTE within cell (LR engine),0,0.6103369007714459
+resnet50,N0 ERM on resampled rows,0,0.7061626561095067
+resnet50,N1 gradient-clipping DAGC,0,0.7385493705684157
+resnet50,N2 ERM on pool rows,0,0.7062601714691085
+resnet50,N3 SMOTE within cell (NumPy),0,0.6841929822136465
+resnet50,T0 ERM,0,0.6245344281196594
+resnet50,T1 class-weighted ERM,0,0.8351755142211914
+resnet50,T2 tone x class-weighted ERM,0,0.8571520447731018
+resnet50,T3 Group DRO tone-only,0,0.6322954893112183
+resnet50,T4 Group DRO tone x class,0,0.8278250694274902
+resnet50,"T5 Group DRO tone-only, present-only update",0,0.6341796517372131
+resnet50,"T6 Group DRO tone x class, present-only update",0,0.8321105241775513
+resnet50,"R0 ERM, released budget",0,0.7829369306564331
+resnet50,"R1 Group DRO tone-only, released budget",0,0.791005551815033
+resnet50,"A1 LR, light only",1,0.6494696330120301
+resnet50,S0 LR on resampled rows,1,0.6451070320884074
+resnet50,S1 SMOTE as released,1,0.7246445083370476
+resnet50,S2 sample-weighted DAGC,1,0.4201226090589667
+resnet50,S4 LR on pool rows,1,0.64650892718444
+resnet50,S3 SMOTE within cell (LR engine),1,0.6088503253529656
+resnet50,N0 ERM on resampled rows,1,0.7049423875097595
+resnet50,N1 gradient-clipping DAGC,1,0.7402943144083965
+resnet50,N2 ERM on pool rows,1,0.7057834403347969
+resnet50,N3 SMOTE within cell (NumPy),1,0.682615489737815
+resnet50,T0 ERM,1,0.6242595911026001
+resnet50,T1 class-weighted ERM,1,0.8397336006164551
+resnet50,T2 tone x class-weighted ERM,1,0.8749639987945557
+resnet50,T3 Group DRO tone-only,1,0.6304401159286499
+resnet50,T4 Group DRO tone x class,1,0.8255884647369385
+resnet50,"T5 Group DRO tone-only, present-only update",1,0.6329500675201416
+resnet50,"T6 Group DRO tone x class, present-only update",1,0.8312177062034607
+resnet50,"R0 ERM, released budget",1,0.7818129062652588
+resnet50,"R1 Group DRO tone-only, released budget",1,0.7880373001098633
+resnet50,"A1 LR, light only",7,0.6494696330120301
+resnet50,S0 LR on resampled rows,7,0.644198107968418
+resnet50,S1 SMOTE as released,7,0.7271318841463614
+resnet50,S2 sample-weighted DAGC,7,0.4259424279412716
+resnet50,S4 LR on pool rows,7,0.6457881875552896
+resnet50,S3 SMOTE within cell (LR engine),7,0.6075010018553332
+resnet50,N0 ERM on resampled rows,7,0.7041156619501046
+resnet50,N1 gradient-clipping DAGC,7,0.7335471876355804
+resnet50,N2 ERM on pool rows,7,0.7051779455255793
+resnet50,N3 SMOTE within cell (NumPy),7,0.6778380691726935
+resnet50,T0 ERM,7,0.6249006390571594
+resnet50,T1 class-weighted ERM,7,0.84232497215271
+resnet50,T2 tone x class-weighted ERM,7,0.8654506206512451
+resnet50,T3 Group DRO tone-only,7,0.6311283111572266
+resnet50,T4 Group DRO tone x class,7,0.8261233568191528
+resnet50,"T5 Group DRO tone-only, present-only update",7,0.6342155337333679
+resnet50,"T6 Group DRO tone x class, present-only update",7,0.8325738310813904
+resnet50,"R0 ERM, released budget",7,0.7821100354194641
+resnet50,"R1 Group DRO tone-only, released budget",7,0.7883625030517578
+resnet50,"A1 LR, light only",99,0.6494696330120301
+resnet50,S0 LR on resampled rows,99,0.6461554870949324
+resnet50,S1 SMOTE as released,99,0.7308527537694594
+resnet50,S2 sample-weighted DAGC,99,0.4302581629963467
+resnet50,S4 LR on pool rows,99,0.6462771425915513
+resnet50,S3 SMOTE within cell (LR engine),99,0.6068152023256916
+resnet50,N0 ERM on resampled rows,99,0.7058133802819732
+resnet50,N1 gradient-clipping DAGC,99,0.743065211905488
+resnet50,N2 ERM on pool rows,99,0.7055565823313659
+resnet50,N3 SMOTE within cell (NumPy),99,0.6789829469327608
+resnet50,T0 ERM,99,0.6242799162864685
+resnet50,T1 class-weighted ERM,99,0.8242286443710327
+resnet50,T2 tone x class-weighted ERM,99,0.8567200303077698
+resnet50,T3 Group DRO tone-only,99,0.6299895644187927
+resnet50,T4 Group DRO tone x class,99,0.8212758898735046
+resnet50,"T5 Group DRO tone-only, present-only update",99,0.6321145296096802
+resnet50,"T6 Group DRO tone x class, present-only update",99,0.8261879682540894
+resnet50,"R0 ERM, released budget",99,0.7815222144126892
+resnet50,"R1 Group DRO tone-only, released budget",99,0.7878823280334473
+dinov2,"A1 LR, light only",42,0.5939705390348067
+dinov2,S0 LR on resampled rows,42,0.5932070004468877
+dinov2,S1 SMOTE as released,42,0.638193078134235
+dinov2,S2 sample-weighted DAGC,42,0.4087788981190966
+dinov2,S4 LR on pool rows,42,0.592152022037464
+dinov2,S3 SMOTE within cell (LR engine),42,0.5617588599165434
+dinov2,N0 ERM on resampled rows,42,0.6613220837398386
+dinov2,N1 gradient-clipping DAGC,42,0.7126690840131453
+dinov2,N2 ERM on pool rows,42,0.660903861122711
+dinov2,N3 SMOTE within cell (NumPy),42,0.6533384811778967
+dinov2,T0 ERM,42,0.6011228561401367
+dinov2,T1 class-weighted ERM,42,0.8170354962348938
+dinov2,T2 tone x class-weighted ERM,42,0.8587666749954224
+dinov2,T3 Group DRO tone-only,42,0.6051986813545227
+dinov2,T4 Group DRO tone x class,42,0.8058202862739563
+dinov2,"T5 Group DRO tone-only, present-only update",42,0.6076300144195557
+dinov2,"T6 Group DRO tone x class, present-only update",42,0.8196948766708374
+dinov2,"R0 ERM, released budget",42,0.7565615177154541
+dinov2,"R1 Group DRO tone-only, released budget",42,0.7666562795639038
+dinov2,"A1 LR, light only",0,0.5939705390348067
+dinov2,S0 LR on resampled rows,0,0.5929934603307712
+dinov2,S1 SMOTE as released,0,0.645561974652061
+dinov2,S2 sample-weighted DAGC,0,0.39193606951416726
+dinov2,S4 LR on pool rows,0,0.5916369637861365
+dinov2,S3 SMOTE within cell (LR engine),0,0.5605245645443213
+dinov2,N0 ERM on resampled rows,0,0.6638990016256947
+dinov2,N1 gradient-clipping DAGC,0,0.7118642691927796
+dinov2,N2 ERM on pool rows,0,0.6634498363772787
+dinov2,N3 SMOTE within cell (NumPy),0,0.6544472147926738
+dinov2,T0 ERM,0,0.6011071801185608
+dinov2,T1 class-weighted ERM,0,0.8071315884590149
+dinov2,T2 tone x class-weighted ERM,0,0.8477152585983276
+dinov2,T3 Group DRO tone-only,0,0.6060836911201477
+dinov2,T4 Group DRO tone x class,0,0.7948253154754639
+dinov2,"T5 Group DRO tone-only, present-only update",0,0.6075745224952698
+dinov2,"T6 Group DRO tone x class, present-only update",0,0.804885983467102
+dinov2,"R0 ERM, released budget",0,0.7584771513938904
+dinov2,"R1 Group DRO tone-only, released budget",0,0.7712228298187256
+dinov2,"A1 LR, light only",1,0.5939705390348067
+dinov2,S0 LR on resampled rows,1,0.5896376991435924
+dinov2,S1 SMOTE as released,1,0.6419751682148039
+dinov2,S2 sample-weighted DAGC,1,0.38573409517101975
+dinov2,S4 LR on pool rows,1,0.5905756149225684
+dinov2,S3 SMOTE within cell (LR engine),1,0.5616486268807226
+dinov2,N0 ERM on resampled rows,1,0.6611584681368355
+dinov2,N1 gradient-clipping DAGC,1,0.7097838669617035
+dinov2,N2 ERM on pool rows,1,0.6616795047026651
+dinov2,N3 SMOTE within cell (NumPy),1,0.6535848421316933
+dinov2,T0 ERM,1,0.6003732681274414
+dinov2,T1 class-weighted ERM,1,0.8086779117584229
+dinov2,T2 tone x class-weighted ERM,1,0.8594081401824951
+dinov2,T3 Group DRO tone-only,1,0.6043180823326111
+dinov2,T4 Group DRO tone x class,1,0.7899418473243713
+dinov2,"T5 Group DRO tone-only, present-only update",1,0.6062335968017578
+dinov2,"T6 Group DRO tone x class, present-only update",1,0.8050016164779663
+dinov2,"R0 ERM, released budget",1,0.7573910355567932
+dinov2,"R1 Group DRO tone-only, released budget",1,0.7670745849609375
+dinov2,"A1 LR, light only",7,0.5939705390348067
+dinov2,S0 LR on resampled rows,7,0.5903318835244014
+dinov2,S1 SMOTE as released,7,0.6438945356241343
+dinov2,S2 sample-weighted DAGC,7,0.38955437443273117
+dinov2,S4 LR on pool rows,7,0.5914352098299949
+dinov2,S3 SMOTE within cell (LR engine),7,0.5576390960160861
+dinov2,N0 ERM on resampled rows,7,0.6618030123268391
+dinov2,N1 gradient-clipping DAGC,7,0.7038989636706096
+dinov2,N2 ERM on pool rows,7,0.6628466084809297
+dinov2,N3 SMOTE within cell (NumPy),7,0.6469049504072313
+dinov2,T0 ERM,7,0.600714921951294
+dinov2,T1 class-weighted ERM,7,0.8109264373779297
+dinov2,T2 tone x class-weighted ERM,7,0.8346530795097351
+dinov2,T3 Group DRO tone-only,7,0.6046995520591736
+dinov2,T4 Group DRO tone x class,7,0.7949668765068054
+dinov2,"T5 Group DRO tone-only, present-only update",7,0.6068819761276245
+dinov2,"T6 Group DRO tone x class, present-only update",7,0.8059281706809998
+dinov2,"R0 ERM, released budget",7,0.7569754719734192
+dinov2,"R1 Group DRO tone-only, released budget",7,0.7667845487594604
+dinov2,"A1 LR, light only",99,0.5939705390348067
+dinov2,S0 LR on resampled rows,99,0.5907159895139154
+dinov2,S1 SMOTE as released,99,0.6441447263999888
+dinov2,S2 sample-weighted DAGC,99,0.39754404797118087
+dinov2,S4 LR on pool rows,99,0.5920756855136577
+dinov2,S3 SMOTE within cell (LR engine),99,0.5583675730677741
+dinov2,N0 ERM on resampled rows,99,0.6611523462653266
+dinov2,N1 gradient-clipping DAGC,99,0.7023617882951765
+dinov2,N2 ERM on pool rows,99,0.6611774447440891
+dinov2,N3 SMOTE within cell (NumPy),99,0.648525750387656
+dinov2,T0 ERM,99,0.6002267599105835
+dinov2,T1 class-weighted ERM,99,0.7914211750030518
+dinov2,T2 tone x class-weighted ERM,99,0.8454248905181885
+dinov2,T3 Group DRO tone-only,99,0.6038629412651062
+dinov2,T4 Group DRO tone x class,99,0.7827993631362915
+dinov2,"T5 Group DRO tone-only, present-only update",99,0.6056145429611206
+dinov2,"T6 Group DRO tone x class, present-only update",99,0.7912428379058838
+dinov2,"R0 ERM, released budget",99,0.7559999227523804
+dinov2,"R1 Group DRO tone-only, released budget",99,0.7664030194282532

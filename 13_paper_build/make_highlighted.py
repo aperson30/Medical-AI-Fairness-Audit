@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 """Generate paper_revised_highlighted.tex from a true diff against the ORIGINAL
 submission. Never hand-edit the highlighted file; regenerate it."""
-import difflib, re, sys
+import difflib, re, sys, os
 import glob
-ORIG=(glob.glob('/sessions/*/mnt/Desktop/IEE ACESS/paper.tex')
-      +glob.glob('/sessions/*/mnt/IEE ACESS/paper.tex')
-      +glob.glob('/Users/adityasanjeev/Desktop/IEE ACESS/paper.tex')+[''])[0]
+ORIG=os.environ.get('ORIG_TEX','')
 import os
 if not os.path.exists(ORIG): ORIG=os.environ.get('ORIG_TEX', ORIG)
-orig=open(ORIG,errors='ignore').read(); new=open('paper_revised_clean.tex').read()
+orig=open(ORIG,errors='ignore').read(); new=open('paper_round2.tex').read()
 po=re.split(r'(\n\s*\n)',orig); pn=re.split(r'(\n\s*\n)',new)
 oc=[p for i,p in enumerate(po) if i%2==0]; nc=[p for i,p in enumerate(pn) if i%2==0]
 sm=difflib.SequenceMatcher(None,[p.strip() for p in oc],[p.strip() for p in nc])
@@ -109,12 +107,12 @@ if '\\newcommand{\\rev}' not in res:
     lines.insert(at + 1, PREAMBLE)
     res = '\n'.join(lines)
 
-open('paper_revised_highlighted.tex','w').write(res)
+open('paper_round2_highlighted.tex','w').write(res)
 print(f'highlighted: {n_para} prose paragraphs + {n_line} structural blocks marked; '
       f'{res.count(chr(92)+"rev{")} total \\rev spans')
 
 # Tabular rows cannot carry \rev safely, so list them for the response letter.
-with open('CHANGED_TABLE_ROWS.md', 'w') as fh:
+with open('CHANGED_TABLE_ROWS_ROUND2.md', 'w') as fh:
     fh.write('# Table rows changed since the original submission\n\n')
     fh.write('These lines differ from the original submission but cannot be marked in\n'
              'the highlighted PDF, because wrapping a tabular row in `\\rev{}` produces a\n'
@@ -130,4 +128,4 @@ with open('CHANGED_TABLE_ROWS.md', 'w') as fh:
     else:
         fh.write('_None: no tabular row differs from the original submission._\n')
 print(f'unmarkable tabular rows: {len(truly)} genuinely changed '
-      f'(of {len(UNMARKABLE)} in changed floats) -> CHANGED_TABLE_ROWS.md')
+      f'(of {len(UNMARKABLE)} in changed floats) -> CHANGED_TABLE_ROWS_ROUND2.md')
